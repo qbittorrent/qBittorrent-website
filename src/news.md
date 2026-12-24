@@ -4,6 +4,60 @@ permalink: "{{ page.filePathStem }}.html"
 ---
 <a href="news_feed.atom"><img src="img/rss-color.svg" class="rss" alt="Atom feed"></a>
 
+### Thu Dec 24th 2026 - qBittorrent v5.3.2 release
+
+qBittorrent v5.3.2 was released.<br>
+The default version is now based on libtorrent 2.1.x series. It should have less I/O problems compared to 2.0.x series for those who chose to stay on the 1.2.x series. A version based on the 1.2.x series is still provided.
+
+From this version the builds are using OpenSSL 3.5.x series. Up until now, they used the 3.6.x series which are no longer supported upstream. Newer OpenSSL series (4.x.x) can't be used because the libtorrent 1.2.x backend isn't compatible.
+
+**Updated NOTICE for heavy seeders**: Previous releases discouraged the use of the version based on libtorrent 2.1.x, due to read performance issues for heavy seeders. However, the latest version of libtorrent 2.1.x is supposed to have fixed those issues. Try using it with qbittorrent v5.3.2.
+
+<details>
+<summary>Library versions</summary>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Library</th>
+      <th scope="col">Version</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>libtorrent</td>
+      <td>1.2.20+gitc5ff6c3186 / 2.1.3+gitf842b09db3</td>
+    </tr>
+    <tr>
+      <td>Qt</td>
+      <td>6.11.3</td>
+    </tr>
+    <tr>
+      <td>Boost</td>
+      <td>1.86 / 1.92</td>
+    </tr>
+  </tbody>
+</table>
+</details>
+
+v5.3.2 changelog:
+- BUGFIX: Correctly update item-by-path mapping on folder renamed (glassez) [#25135](https://github.com/qbittorrent/qBittorrent/pull/25135)
+- BUGFIX: Ignore invalid port mapping handles (jsavyasachi) [#25260](https://github.com/qbittorrent/qBittorrent/pull/25260)
+- BUGFIX: Suppress the misleading Qt translation warning for English (pederbe) [#25453](https://github.com/qbittorrent/qBittorrent/pull/25453)
+- BUGFIX: Fix crash when exiting after downloads complete (droplet-gag-saint) [#25459](https://github.com/qbittorrent/qBittorrent/pull/25459)
+- BUGFIX: Query torrent and files progress with the same granularity (glassez) [#25474](https://github.com/qbittorrent/qBittorrent/pull/25474)
+- BUGFIX: Avoid separate event loop in RaisedMessageBox static methods (glassez) [#25547](https://github.com/qbittorrent/qBittorrent/pull/25547)
+- BUGFIX: Fix crash when merging trackers to removed torrent (savef) [#25556](https://github.com/qbittorrent/qBittorrent/pull/25556)
+- WEBUI: Open Transfers if the saved tab is hidden (ThanhNguyxn07) [#25559](https://github.com/qbittorrent/qBittorrent/pull/25559)
+- WEBUI: Don't expire connections mid-request (zichen0116) [#25563](https://github.com/qbittorrent/qBittorrent/pull/25563)
+- PLUGINS: Expose TorrentOperatingMode to Lua (glassez) [#25418](https://github.com/qbittorrent/qBittorrent/pull/25418)
+- PLUGINS: Make ShareLimitsMode fields writable by Lua plugins (glassez) [#25419](https://github.com/qbittorrent/qBittorrent/pull/25419)
+- PLUGINS: Fix Lua functions cannot be called with some argument types (glassez) [#25430](https://github.com/qbittorrent/qBittorrent/pull/25430)
+- PLUGINS: Expose Tag to Lua (glassez) [#25431](https://github.com/qbittorrent/qBittorrent/pull/25431)
+- WINDOWS: NSIS: Revise "start qBittorrent on Windows startup" (Chocobo1) [#25342](https://github.com/qbittorrent/qBittorrent/pull/25342)
+- WINDOWS: NSIS: Prevent finish page re-entrancy hang (matheusmonteiro15) [#25584](https://github.com/qbittorrent/qBittorrent/pull/25584)
+- MACOS: Fix deletion checkbox alignment (tirlarim) [#25274](https://github.com/qbittorrent/qBittorrent/pull/25274)
+- [Full changes](https://github.com/qbittorrent/qBittorrent/compare/release-5.3.1...release-5.3.2)
+
 ### Tue Nov 24th 2026 - qBittorrent v5.3.1 release
 
 qBittorrent v5.3.1 was released.<br>

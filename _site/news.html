@@ -25,7 +25,7 @@
   </head>
   <body>
     <span id="forkongithub">
-      <a href="download">Latest: v5.3.1</a>
+      <a href="download">Latest: v5.3.2</a>
     </span>
 
     <div id="MainBox">
@@ -52,6 +52,56 @@
             <div id="content">
               <div class="stretcher" id="StretchHome">
 <p><a href="news_feed.atom"><img src="img/rss-color.svg" class="rss" alt="Atom feed"></a></p>
+<h3 id="thu-dec-24th-2026---qbittorrent-v5.3.2-release" tabindex="-1"><a class="header-anchor" href="#thu-dec-24th-2026---qbittorrent-v5.3.2-release">Thu Dec 24th 2026 - qBittorrent v5.3.2 release</a></h3>
+<p>qBittorrent v5.3.2 was released.<br>
+The default version is now based on libtorrent 2.1.x series. It should have less I/O problems compared to 2.0.x series for those who chose to stay on the 1.2.x series. A version based on the 1.2.x series is still provided.</p>
+<p>From this version the builds are using OpenSSL 3.5.x series. Up until now, they used the 3.6.x series which are no longer supported upstream. Newer OpenSSL series (4.x.x) can't be used because the libtorrent 1.2.x backend isn't compatible.</p>
+<p><strong>Updated NOTICE for heavy seeders</strong>: Previous releases discouraged the use of the version based on libtorrent 2.1.x, due to read performance issues for heavy seeders. However, the latest version of libtorrent 2.1.x is supposed to have fixed those issues. Try using it with qbittorrent v5.3.2.</p>
+<details>
+<summary>Library versions</summary>
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Library</th>
+      <th scope="col">Version</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>libtorrent</td>
+      <td>1.2.20+gitc5ff6c3186 / 2.1.3+gitf842b09db3</td>
+    </tr>
+    <tr>
+      <td>Qt</td>
+      <td>6.11.3</td>
+    </tr>
+    <tr>
+      <td>Boost</td>
+      <td>1.86 / 1.92</td>
+    </tr>
+  </tbody>
+</table>
+</details>
+<p>v5.3.2 changelog:</p>
+<ul>
+<li>BUGFIX: Correctly update item-by-path mapping on folder renamed (glassez) <a href="https://github.com/qbittorrent/qBittorrent/pull/25135">#25135</a></li>
+<li>BUGFIX: Ignore invalid port mapping handles (jsavyasachi) <a href="https://github.com/qbittorrent/qBittorrent/pull/25260">#25260</a></li>
+<li>BUGFIX: Suppress the misleading Qt translation warning for English (pederbe) <a href="https://github.com/qbittorrent/qBittorrent/pull/25453">#25453</a></li>
+<li>BUGFIX: Fix crash when exiting after downloads complete (droplet-gag-saint) <a href="https://github.com/qbittorrent/qBittorrent/pull/25459">#25459</a></li>
+<li>BUGFIX: Query torrent and files progress with the same granularity (glassez) <a href="https://github.com/qbittorrent/qBittorrent/pull/25474">#25474</a></li>
+<li>BUGFIX: Avoid separate event loop in RaisedMessageBox static methods (glassez) <a href="https://github.com/qbittorrent/qBittorrent/pull/25547">#25547</a></li>
+<li>BUGFIX: Fix crash when merging trackers to removed torrent (savef) <a href="https://github.com/qbittorrent/qBittorrent/pull/25556">#25556</a></li>
+<li>WEBUI: Open Transfers if the saved tab is hidden (ThanhNguyxn07) <a href="https://github.com/qbittorrent/qBittorrent/pull/25559">#25559</a></li>
+<li>WEBUI: Don't expire connections mid-request (zichen0116) <a href="https://github.com/qbittorrent/qBittorrent/pull/25563">#25563</a></li>
+<li>PLUGINS: Expose TorrentOperatingMode to Lua (glassez) <a href="https://github.com/qbittorrent/qBittorrent/pull/25418">#25418</a></li>
+<li>PLUGINS: Make ShareLimitsMode fields writable by Lua plugins (glassez) <a href="https://github.com/qbittorrent/qBittorrent/pull/25419">#25419</a></li>
+<li>PLUGINS: Fix Lua functions cannot be called with some argument types (glassez) <a href="https://github.com/qbittorrent/qBittorrent/pull/25430">#25430</a></li>
+<li>PLUGINS: Expose Tag to Lua (glassez) <a href="https://github.com/qbittorrent/qBittorrent/pull/25431">#25431</a></li>
+<li>WINDOWS: NSIS: Revise &quot;start qBittorrent on Windows startup&quot; (Chocobo1) <a href="https://github.com/qbittorrent/qBittorrent/pull/25342">#25342</a></li>
+<li>WINDOWS: NSIS: Prevent finish page re-entrancy hang (matheusmonteiro15) <a href="https://github.com/qbittorrent/qBittorrent/pull/25584">#25584</a></li>
+<li>MACOS: Fix deletion checkbox alignment (tirlarim) <a href="https://github.com/qbittorrent/qBittorrent/pull/25274">#25274</a></li>
+<li><a href="https://github.com/qbittorrent/qBittorrent/compare/release-5.3.1...release-5.3.2">Full changes</a></li>
+</ul>
 <h3 id="tue-nov-24th-2026---qbittorrent-v5.3.1-release" tabindex="-1"><a class="header-anchor" href="#tue-nov-24th-2026---qbittorrent-v5.3.1-release">Tue Nov 24th 2026 - qBittorrent v5.3.1 release</a></h3>
 <p>qBittorrent v5.3.1 was released.<br>
 The default version is now based on libtorrent 2.1.x series. It should have less I/O problems compared to 2.0.x series for those who chose to stay on the 1.2.x series. A version based on the 1.2.x series is still provided.</p>
