@@ -11,10 +11,10 @@
   "type": "module",
   "dependencies": {
     "@swc/cli": "^0.8.2",
-    "@swc/core": "^1.16.22",
+    "@swc/core": "^1.16.32",
     "cheerio": "^1.2.0",
     "commander": "^15.1.0",
     "ts-node": "^10.9.2",
-    "xmlbuilder2": "^4.0.3"
+    "xmlbuilder2": "^5.1.5"
   }
 }
